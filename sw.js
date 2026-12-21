@@ -1,5 +1,5 @@
 // sw.js — app shell cache. API calls always go to the network.
-const CACHE = 'oqool-v3';
+const CACHE = 'oqool-v4';
 const SHELL = [
   './',
   './index.html',
