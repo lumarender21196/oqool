@@ -121,6 +121,11 @@ async function send() {
     picked = selectedModels();
   }
 
+  const hasVideo = S.pending.some((a) => a.kind === 'video');
+  if (hasVideo && picked.some((m) => !m.video)) {
+    toast('في موديل مختار مش بيشوف فيديو — هيشوف الصور بس', 3000);
+  }
+
   const userTurn = {
     id: 't_' + uid(),
     role: 'user',
